@@ -1,0 +1,30 @@
+name = "spiegelman-univariate-extension-jensens-inequality-1980"
+defaultTargets = ["Papers_spiegelman_univariate_extension_jensens_inequality_1980"]
+platformIndependent = true
+enableArtifactCache = true
+restoreAllArtifacts = true
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+warn.sorry = true
+warningAsError = true
+weak.linter.flexible = true
+weak.linter.mathlibStandardSet = true
+weak.linter.sorryStatement = true
+weak.linter.structurePropField = true
+weak.linter.style.header = false
+weak.linter.style.longFile = 1500
+weak.linter.style.longFileDefValue = 1500
+
+[[require]]
+name = "PaperLib"
+git = "https://github.com/google-deepmind/formal-papers"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "Papers_spiegelman_univariate_extension_jensens_inequality_1980"
+roots = []
+globs = ["Papers.spiegelman_univariate_extension_jensens_inequality_1980.+"]
