@@ -1,5 +1,7 @@
 # A Univariate Inequality for Medians (Spiegelman, 1982)
 
+> This formalization is of the published version of the paper (DOI `10.6028/jres.087.009`) — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then, e.g. in a subsequent revision or extended publication. Any remarks here refer only to our attempt to formalize this specific version.
+
 Lean 4 formalization of Clifford Spiegelman's 1982 paper *"A Univariate Inequality for Medians"*, proving the direct median-majorization inequality (including Marshall's quasiconvex extension and Tomkins' unconditional median inequality), the partial converse characterization via indicator-complement test functions, a sharp equal-$p$ theorem for continuous convex functions, formal counterexamples documenting two minor proof/clause boundary issues in the manuscript, and Jackson's $L^p$-quantile conjecture as an explicit `Prop` predicate under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`).
 
 ## Source & Attribution
